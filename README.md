@@ -21,7 +21,7 @@ vvp rtl.vvp
 ```
 
 The testbench stops when the program halts and prints CPUOut and the cycle count. 
-After halt is reached, the testbench then waits 8 cycles before concluding the program has really stopped.
+After halt is reached, the testbench waits 8 cycles before concluding the program has really stopped.
 
 To run a gate-level simulation (needs the SKY130 PDK; set PDK to the folder containing primitives.v):
 ```bash
