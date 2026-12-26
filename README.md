@@ -29,3 +29,6 @@ iverilog -g2012 -DGL -DFUNCTIONAL -DUNIT_DELAY=#1 -o gl.vvp \
     openlane/riscv_core.nl.v risc_v_gatelevel_tb.sv
 vvp gl.vvp
 ```
+
+Supported instructions: 
+add, sub, and, or, sll, slt, srl, addi, andi, ori, slli, slti, srli, lw, sw, beq, bne, blt, bge, jal, jalr, lui
